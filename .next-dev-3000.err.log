@@ -1,0 +1,26 @@
+⚠ Fast Refresh had to perform a full reload when ./app/providers.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload when ./app/providers.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+[browser] The result of getSnapshot should be cached to avoid an infinite loop 
+    at Providers (app/providers.tsx:92:40)
+  90 |
+  91 | export function Providers({ children }: { children: React.ReactNode }) {
+> 92 |   const database = useSyncExternalStore(
+     |                                        ^
+  93 |     subscribeToDatabase,
+  94 |     getDatabaseSnapshot,
+  95 |     getServerSnapshot, (app/providers.tsx:92:40)
+[browser] Maximum update depth exceeded. This can happen when a component calls setState inside useEffect, but useEffect either doesn't have a dependency array, or one of the dependencies changes on every render. 
+[browser] Uncaught Error: Maximum update depth exceeded. This can happen when a component repeatedly calls setState inside componentWillUpdate or componentDidUpdate. React limits the number of nested updates to prevent infinite loops.
+    at RootLayout (app\layout.tsx:19:9)
+  17 |     <html lang="en" className="h-full antialiased">
+  18 |       <body className="min-h-full">
+> 19 |         <Providers>
+     |         ^
+  20 |           <div className="min-h-screen">
+  21 |             <Navigation />
+  22 |             <main className="mx-auto flex w-full max-w-7xl flex-1 px-6 py-8 lg:px-10">
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload when ./app/providers.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload due to a runtime error.
+⚠ Fast Refresh had to perform a full reload when ./lib/mock-db.ts changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+⚠ Fast Refresh had to perform a full reload when ./app/providers.tsx changed. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
